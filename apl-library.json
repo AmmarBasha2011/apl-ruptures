@@ -1,20 +1,20 @@
 {
-  "name": "ruptures",
-  "package": "ruptures",
-  "version": "1.0.0",
-  "title": "مكتبة ruptures — مكتبة ruptures للغة APL للغة APL",
-  "description": "مكتبة ruptures للغة APL. كلمات عربية للغة APL تلف حزمة ruptures.",
-  "entry": "ruptures_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ruptures"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ruptures"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ruptures"
+ "name": "ruptures",
+ "package": "ruptures",
+ "version": "1.0.0",
+ "title": "مكتبة ruptures للغة APL",
+ "description": "مكتبة ruptures للغة APL. كلمات عربية للغة APL تلف حزمة ruptures.",
+ "entry": "ruptures_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ruptures"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ruptures"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ruptures"
 }
