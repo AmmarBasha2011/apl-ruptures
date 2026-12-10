@@ -3,7 +3,7 @@
  "package": "ruptures",
  "version": "1.0.0",
  "title": "مكتبة ruptures للغة APL",
- "description": "مكتبة ruptures للغة APL. كلمات عربية للغة APL تلف حزمة ruptures.",
+ "description": "كشف نقاط التغيّر في الإشارات بأسماء عربية: التكاليف والخوارزميات.",
  "entry": "ruptures_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
